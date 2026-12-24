@@ -1,0 +1,116 @@
+[
+  {
+    "filename": "wrangell-rain.jpg",
+    "title": "Дождь в горах Врангеля",
+    "series": "Аляска",
+    "weather": "rain",
+    "phase": "day",
+    "credit": "Rain in the Wrangell Mountains · NPS / Neal Herbert",
+    "sourceURL": "https://www.flickr.com/photos/alaskanps/39131236075/",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "electric-peak-snow.jpg",
+    "title": "Метель на Электрик-Пик",
+    "series": "Йеллоустон",
+    "weather": "snow",
+    "phase": "day",
+    "credit": "Blowing snow, Electric Peak · NPS / Neal Herbert",
+    "sourceURL": "https://www.nps.gov/media/photo/gallery-item.htm?gid=C360B80A-3D03-4D6B-AB53-F06307F09754&id=1ac41bab-a351-4ac9-9b77-c7971e198d17",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "electric-peak-storm.jpg",
+    "title": "Гроза над Электрик-Пик",
+    "series": "Йеллоустон",
+    "weather": "storm",
+    "phase": "dusk",
+    "credit": "Thunderstorm at sunset, Swan Lake Flat · NPS / Neal Herbert",
+    "sourceURL": "https://www.flickr.com/photos/yellowstonenps/18655359738/",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "lamar-valley-winter-dusk.jpg",
+    "title": "Зимние сумерки в долине Ламар",
+    "series": "Йеллоустон",
+    "weather": "cloudy",
+    "phase": "dusk",
+    "snowCovered": true,
+    "credit": "Winter light after sunset · NPS / Josh Spice",
+    "sourceURL": "https://www.flickr.com/photos/yellowstonenps/49705456308/",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "selawik-moon-night.jpg",
+    "title": "Луна над заснеженным лесом Селавика",
+    "series": "Аляска",
+    "weather": "clear",
+    "phase": "night",
+    "snowCovered": true,
+    "credit": "Moon on a winter night · Lisa Hupp / USFWS",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Moon_on_a_winter_night_(52828170796).jpg",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.fws.gov/disclaimer"
+  },
+  {
+    "filename": "joshua-tree-clear-night.jpg",
+    "title": "Звёзды над деревом Джошуа",
+    "series": "Джошуа-Три",
+    "weather": "clear",
+    "phase": "night",
+    "credit": "Stars and Milky Way above a Joshua tree · Anna Cirimele / NPS",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Stars_and_Milky_Way_above_a_Joshua_tree_(53433923406).jpg",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "joshua-tree-cloudy-night.jpg",
+    "title": "Ночные облака над пустыней",
+    "series": "Джошуа-Три",
+    "weather": "cloudy",
+    "phase": "night",
+    "credit": "Cloudy Night Sky · Lian Law / NPS · Размер изменён",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Cloudy_Night_Sky_(17862852952).jpg",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "filename": "yosemite-mountains-night.jpg",
+    "title": "Горы Йосемити под звёздами",
+    "series": "Йосемити",
+    "weather": "clear",
+    "phase": "night",
+    "credit": "Mountains with stars · Teddy Kelley",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:MountainsWithStars.jpg",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "filename": "grand-teton-winter-dusk.jpg",
+    "title": "Зимние сумерки в Гранд-Титоне",
+    "series": "Гранд-Титон",
+    "weather": "cloudy",
+    "phase": "dusk",
+    "snowCovered": true,
+    "credit": "Teton Range at Sunset · NPS / A. Falgoust",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Teton_Range_at_Sunset_(52098552473).jpg",
+    "license": "Общественное достояние в США",
+    "licenseURL": "https://www.doi.gov/copyright"
+  },
+  {
+    "filename": "fusine-winter-night.jpg",
+    "title": "Зимняя ночь над озёрами Фузине",
+    "series": "Альпы",
+    "weather": "cloudy",
+    "phase": "night",
+    "snowCovered": true,
+    "credit": "Fusine lakes and Mangart mountain on a winter night · Dreamy Pixel · Размер изменён",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Fusine_lakes_and_Mangart_mountain_on_a_winter_night.jpg",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]
